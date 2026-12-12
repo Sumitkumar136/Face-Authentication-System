@@ -667,6 +667,8 @@ screenshots/
 Display it in the README:
 
 ```markdown
+## 📸 Project Demo
+
 ![Face Authentication Demo](screenshots/face-authentication-demo.png)
 ```
 
