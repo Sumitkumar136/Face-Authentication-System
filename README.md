@@ -669,7 +669,7 @@ Display it in the README:
 ```markdown
 ## 📸 Project Demo
 
-![Face Authentication Demo](screenshots/face-authentication-demo.png)
+[![Face Authentication Demo](screenshots/face-authentication-demo.png)](https://github.com/Sumitkumar136/Face-Authentication-System/blob/main/screenshots/face-authentication-demo.png?raw=true)
 ```
 
 ---
