@@ -81,12 +81,6 @@ Face-Authentication-System/
 ├── face_authentication.py
 ├── requirements.txt
 ├── README.md
-├── .gitignore
-│
-├── sumit.jpg
-│
-├── face_detection_yunet_2023mar.onnx
-├── face_recognition_sface_2021dec.onnx
 │
 └── screenshots/
     └── face-authentication-demo.png
