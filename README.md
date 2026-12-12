@@ -74,7 +74,7 @@ Face-Authentication-System/
 Clone the repository using Git:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Face-Authentication-System.git
+git clone https://github.com/Sumitkumar136/Face-Authentication-System.git
 ```
 
 Move into the project directory:
